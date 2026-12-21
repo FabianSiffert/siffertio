@@ -16,7 +16,7 @@
     "react-router-dom": "^7.18.4",
     "react-scripts": "^5.0.1",
     "sass": "^1.105.2",
-    "typescript": "^4.7.4",
+    "typescript": "^7.1.2",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -55,7 +55,7 @@
     "lint-staged": "^17.6.0",
     "prettier": "^2.7.1",
     "ts-jest": "^29.4.15",
-    "typescript": "^4.7.4"
+    "typescript": "^7.1.2"
   },
   "lint-staged": {
     "*.{ts,js}": "eslint --fix",
